@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Sachin Rajagopal — B.Tech AI &amp; Data Science Student at RIT Chennai | Aspiring Entrepreneur</title>
+<meta name="description" content="Sachin Rajagopal — B.Tech AI &amp; Data Science Student at RIT Chennai | Aspiring Entrepreneur. Builder of StudyQuest AI (Exam &amp; Mastery OS, English + Tamil), Cardioc AI Arrest and PlacementQuest AI. My aim is to run a company that helps everyone.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sachin Rajagopal — B.Tech AI &amp; Data Science Student at RIT Chennai | Aspiring Entrepreneur">
+<meta property="og:description" content="Builder of StudyQuest AI, Cardioc AI Arrest and PlacementQuest AI. AI products that help students learn better and reach their placement goal, in English and Tamil.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sachin Rajagopal — B.Tech AI &amp; Data Science Student at RIT Chennai | Aspiring Entrepreneur">
+<meta name="twitter:description" content="Builder of StudyQuest AI, Cardioc AI Arrest and PlacementQuest AI. My aim is to run a company that helps everyone.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sachin Rajagopal","jobTitle":"B.Tech AI & Data Science Student at RIT Chennai | Aspiring Entrepreneur","description":"My aim is to run a company that helps everyone.","affiliation":{"@type":"CollegeOrUniversity","name":"Rajalakshmi Institute of Technology, Chennai"},"knowsLanguage":["Tamil","English"],"sameAs":["https://github.com/sachin-rajagopal","https://www.linkedin.com/in/sachin-rajagopal-6967aa458/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0b09;--bg2:#0f110e;--card:#141613;--card2:#1a1d17;
+  --line:#262a23;--line2:#3a4033;
+  --text:#f4f6ee;--muted:#b9bfae;--dim:#929a86;
+  --accent:#c8f04a;--accent-ink:#16200a;--accent-dim:#2a3517;
+  --amber:#f0c84a;--coral:#ff9a7a;
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+::selection{background:var(--accent);color:var(--accent-ink)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer;min-height:2.75rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3,h4{font-family:"Archivo",sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:96px 0}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:2px;background:var(--accent);flex:none}
+.sec-title{font-size:clamp(2rem,5.2vw,3.4rem);font-weight:900;text-transform:uppercase}
+.sec-title em{font-style:italic;color:var(--accent)}
+.sec-sub{color:var(--muted);max-width:660px;margin:16px 0 0;font-size:1.05rem}
+.skip{position:fixed;left:12px;top:12px;transform:translateY(-300%);background:var(--accent);color:var(--accent-ink);font-weight:800;padding:12px 20px;z-index:200;border-radius:12px;transition:transform .2s}
+.skip:focus{transform:translateY(0)}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--accent),#7fae2e);width:0;z-index:100}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(10,11,9,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.02em}
+.monogram{width:38px;height:38px;border-radius:11px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:.95rem;flex:none}
+.logo small{display:block;font-family:"JetBrains Mono",monospace;font-weight:600;font-size:.62rem;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+.logo .sub-short{display:none}
+.nav-links{display:flex;gap:4px;margin-left:auto}
+.nav-links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem;padding:10px 13px;border-radius:10px}
+.nav-links a:hover{color:var(--text);background:var(--card2)}
+.nav-cta{margin-left:10px;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+@media(max-width:900px){.nav-links{display:none}.nav-cta{margin-left:auto}}
+@media(max-width:640px){
+  nav .wrap{padding:0 16px}
+  .nav-in{height:auto;min-height:64px;padding:10px 0;gap:12px}
+  .logo{gap:9px;min-width:0;flex:1 1 auto;font-size:.94rem;line-height:1.15}
+  .monogram{width:34px;height:34px;border-radius:10px}
+  .logo .sub-full{display:none}
+  .logo .sub-short{display:block;font-size:.58rem;letter-spacing:.09em;line-height:1.45;margin-top:2px;white-space:normal;overflow-wrap:break-word}
+  .nav-cta{flex:none;margin-left:0;padding:9px 14px;font-size:.85rem}
+}
+
+/* HERO */
+.hero{padding:78px 0 0;position:relative;overflow:hidden;background:
+  radial-gradient(900px 480px at 85% -10%,rgba(200,240,74,.13),transparent 60%),
+  linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:auto,72px 72px,72px 72px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+#particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.7}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none}
+.orb-a{width:480px;height:480px;background:rgba(200,240,74,.16);top:-190px;right:-120px;animation:drift 16s ease-in-out infinite alternate}
+.orb-b{width:340px;height:340px;background:rgba(64,145,108,.16);bottom:80px;left:-170px;animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-42px,34px) scale(1.1)}}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.avail{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line2);background:rgba(20,22,19,.85);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:700;color:var(--muted)}
+.avail i{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(200,240,74,.5)}50%{box-shadow:0 0 0 7px rgba(200,240,74,0)}}
+.hero-loc{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--dim);letter-spacing:.1em;text-align:right;padding-top:8px}
+@media(max-width:640px){.hero-loc{display:none}.hero{padding-top:52px}}
+.hero h1{font-size:clamp(3rem,11vw,8rem);font-weight:900;text-transform:uppercase;margin-top:34px}
+.hero h1 .solid{display:block;background:linear-gradient(92deg,#fff 30%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .outline{display:block;color:transparent;-webkit-text-stroke:2px var(--text)}
+.hero h1 .dot{color:var(--accent);-webkit-text-stroke:0}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;margin-top:38px;align-items:start}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.exact-title{font-family:"Archivo",sans-serif;font-size:clamp(1.3rem,3.2vw,2rem);font-weight:800;line-height:1.25}
+.exact-title em{color:var(--accent);font-style:italic}
+.aim{margin:22px 0 0;font-size:1.14rem;font-weight:700;line-height:1.5;border-left:3px solid var(--accent);padding-left:18px;max-width:560px}
+.aim span{display:block;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.rotator{margin-top:20px;font-family:"JetBrains Mono",monospace;font-size:.95rem;color:var(--muted);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rotator .prompt{color:var(--accent);font-weight:700}
+#typed{color:var(--text);font-weight:700;border-right:2px solid var(--accent);padding-right:4px;min-height:1.4em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;font-size:.98rem;padding:15px 26px;border-radius:999px;border:1px solid var(--line2);transition:transform .18s,background .18s;min-height:2.75rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn-ghost{background:rgba(20,22,19,.75);color:var(--text)}
+.btn-ghost:hover{background:var(--card2)}
+.hero-card{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:26px}
+.hero-card .who{display:flex;gap:16px;align-items:center}
+.avatar{width:72px;height:72px;border-radius:20px;background:linear-gradient(140deg,var(--accent),#7fae2e);color:var(--accent-ink);display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;font-size:1.7rem;flex:none}
+.hero-card h2{font-size:1.25rem;font-weight:800}
+.hero-card .role{color:var(--accent);font-weight:700;font-size:.88rem;margin-top:3px;line-height:1.45}
+.fact{border-top:1px solid var(--line);padding:13px 0;display:flex;justify-content:space-between;gap:16px;font-size:.93rem}
+.fact:first-of-type{margin-top:20px}
+.fact span{color:var(--dim);font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding-top:3px;flex:none}
+.fact b{text-align:right;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px;position:relative;z-index:1}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:rgba(20,22,19,.82);border:1px solid var(--line2);border-radius:18px;padding:22px 20px}
+.stat .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:2.6rem;line-height:1;color:var(--accent)}
+.stat .n small{font-size:1.15rem;color:var(--text)}
+.stat .l{color:var(--muted);font-size:.88rem;font-weight:700;margin-top:8px;line-height:1.45}
+.marquee{margin-top:52px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);overflow:hidden;position:relative;z-index:1}
+.marquee-track{display:flex;width:max-content;animation:scroll 30s linear infinite;padding:15px 0}
+.marquee span{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:1rem;padding:0 26px;white-space:nowrap;color:var(--muted)}
+.marquee span b{color:var(--accent)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.tilt{transform-style:preserve-3d;will-change:transform}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:54px;margin-top:44px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.about-grid p{color:var(--muted);font-size:1.07rem;margin:0 0 18px}
+.about-grid p b{color:var(--text)}
+.pillars{display:grid;gap:14px;align-content:start}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;gap:16px}
+.pillar .num{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.5rem;color:var(--accent);flex:none;line-height:1.1}
+.pillar h3{font-size:1.05rem;font-weight:800}
+.pillar p{margin:5px 0 0;color:var(--muted);font-size:.95rem}
+
+/* PROJECTS / CASE STUDIES */
+#projects{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proj{margin-top:54px;background:var(--card);border:1px solid var(--line2);border-radius:26px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.proj:hover{border-color:#4c5c30;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.proj-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:900px){.proj-grid{grid-template-columns:minmax(0,1fr)}}
+.proj-info{padding:40px;min-width:0}
+@media(max-width:640px){.proj-info{padding:28px 22px}}
+.proj-tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:5px 12px;border-radius:999px}
+.proj-tag.alt{background:transparent;color:var(--accent);border:1px solid #4c5c30}
+.proj h3{font-size:clamp(1.85rem,4.4vw,2.85rem);font-weight:900;margin:18px 0 6px}
+.proj .tagline{font-family:"Archivo",sans-serif;font-weight:700;color:var(--muted);font-size:1.05rem}
+.case{display:grid;gap:14px;margin-top:24px}
+.case-block{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--bg2)}
+.case-block h4{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
+.case-block p{margin:0;color:var(--muted);font-size:.97rem}
+.case-block p b{color:var(--text)}
+.feat{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.feat li{display:flex;gap:11px;color:var(--muted);font-size:.97rem}
+.feat li::before{content:"→";color:var(--accent);font-weight:800;flex:none}
+.feat b{color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:600;border:1px solid var(--line2);color:var(--muted);padding:6px 12px;border-radius:999px}
+.status{display:flex;gap:10px;align-items:flex-start;margin-top:24px;font-size:.92rem;color:var(--muted);background:var(--accent-dim);border:1px solid #3d4c22;border-radius:12px;padding:13px 15px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;margin-top:8px}
+.status b{color:var(--text)}
+.proj-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.proj-visual{background:#0d100b;border-left:1px solid var(--line);padding:34px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;min-height:420px;min-width:0}
+@media(max-width:900px){.proj-visual{border-left:none;border-top:1px solid var(--line);min-height:0;padding:26px 18px}}
+.mock{width:100%;max-width:470px;background:#11150f;border:1px solid var(--line2);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.mock-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:#151a12}
+.mock-bar i{width:10px;height:10px;border-radius:50%;background:#39402f;flex:none}
+.mock-bar i:first-child{background:var(--accent)}
+.mock-bar span{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--dim);margin-left:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mock-body{display:grid;grid-template-columns:118px 1fr;min-height:290px}
+@media(max-width:420px){.mock-body{grid-template-columns:92px 1fr}}
+.mock-side{border-right:1px solid var(--line);padding:16px 13px;display:grid;gap:6px;align-content:start}
+.mock-side div{font-size:.76rem;font-weight:700;color:var(--dim);padding:7px 10px;border-radius:8px}
+.mock-side div.on{background:var(--accent-dim);color:var(--accent)}
+.mock-main{padding:18px;min-width:0}
+.mock-main h4{font-size:1rem}
+.mock-main .sub{color:var(--dim);font-size:.78rem;margin:3px 0 14px;line-height:1.5}
+.tree{font-family:"JetBrains Mono",monospace;font-size:.78rem;line-height:2;color:var(--muted)}
+.tree b{color:var(--accent)}
+.tree .done{color:var(--dim);text-decoration:line-through}
+.qrow{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.qrow span{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;padding:6px 10px;border-radius:8px;background:var(--card2);border:1px solid var(--line2)}
+.qrow span.hot{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.mock-progress{height:8px;background:var(--card2);border-radius:99px;overflow:hidden;margin-top:16px}
+.mock-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7fae2e,var(--accent));border-radius:99px;transition:width 1.4s ease .2s}
+.mock-progress.go i{width:66%}
+.mock-note{font-size:.74rem;color:var(--dim);margin-top:7px;font-family:"JetBrains Mono",monospace;line-height:1.6}
+
+/* pipeline */
+.viz{width:100%;max-width:470px}
+.viz h4{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:16px;text-align:center}
+.pipeline{display:grid;grid-template-columns:repeat(4,1fr)}
+@media(max-width:420px){.pipeline{grid-template-columns:repeat(2,1fr);gap:18px 0}.pipe::before{display:none}}
+.pipe{text-align:center;position:relative;padding:0 4px;background:none;border:none;color:var(--text)}
+.pipe::before{content:"";position:absolute;top:21px;left:-50%;width:100%;height:2px;background:linear-gradient(90deg,var(--line2),var(--accent));z-index:0}
+.pipe:first-child::before{display:none}
+.pipe .dot2{width:44px;height:44px;margin:0 auto;border-radius:50%;background:var(--card2);border:2px solid var(--line2);display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;color:var(--muted);position:relative;z-index:1;transition:all .2s}
+.pipe b{display:block;font-size:.8rem;margin-top:9px;line-height:1.35}
+.pipe span{font-size:.72rem;color:var(--dim);line-height:1.35;display:block;margin-top:2px}
+.pipe[aria-pressed="true"] .dot2{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pipe[aria-pressed="true"] b{color:var(--accent)}
+.pipe-detail{margin-top:18px;background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:.92rem;text-align:center;min-height:3.4em}
+.pipe-detail b{color:var(--text)}
+
+/* 25-mark visual */
+.paper{background:var(--card);border:1px solid var(--line2);border-radius:16px;padding:22px}
+.paper-top{display:flex;align-items:center;gap:18px}
+.paper-num{font-family:"Archivo",sans-serif;font-weight:900;font-size:3.6rem;line-height:1;color:var(--accent)}
+.paper-num small{display:block;font-size:.72rem;font-family:"JetBrains Mono",monospace;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-top:4px}
+.paper-meta{color:var(--muted);font-size:.92rem}
+.paper-meta b{color:var(--text);display:block;font-family:"Archivo",sans-serif;font-size:1.02rem}
+.ticks{display:flex;gap:3px;margin-top:18px}
+.ticks i{flex:1;height:22px;border-radius:3px;background:var(--card2);border:1px solid var(--line);transition:background .3s}
+.ticks.go i{background:var(--accent);border-color:var(--accent)}
+.ticks-cap{font-family:"JetBrains Mono",monospace;font-size:.7rem;color:var(--dim);margin-top:8px;text-align:center;letter-spacing:.06em}
+.style-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.style-btn{flex:1;min-width:110px;background:var(--bg2);border:1px solid var(--line2);color:var(--muted);font-weight:800;font-size:.84rem;padding:11px 8px;border-radius:10px}
+.style-btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.style-detail{margin-top:12px;color:var(--muted);font-size:.9rem;text-align:center;min-height:2.6em}
+.style-detail b{color:var(--text)}
+
+/* Cardioc visual */
+.cardio-body{padding:22px}
+@media(max-width:420px){.cardio-body{padding:18px 15px}}
+.cardio-head{display:flex;align-items:center;gap:14px}
+.cardio-icon{width:48px;height:48px;border-radius:14px;background:var(--accent-dim);border:1px solid #4c5c30;display:grid;place-items:center;flex:none}
+.cardio-icon svg{width:27px;height:27px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cardio-head h4{font-size:1.05rem}
+.cardio-head p{margin:2px 0 0;color:var(--dim);font-size:.8rem}
+.ecg{margin:20px 0 4px;border:1px solid var(--line);border-radius:12px;background:#0d100b;padding:12px 14px;overflow:hidden}
+.ecg svg{display:block;width:100%;height:54px}
+.ecg polyline{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:520;stroke-dashoffset:520;animation:ecg-draw 3.2s ease-in-out infinite}
+@keyframes ecg-draw{0%{stroke-dashoffset:520}55%,100%{stroke-dashoffset:0}}
+.cardio-inputs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+@media(max-width:420px){.cardio-inputs{grid-template-columns:1fr}}
+.cardio-inputs span{font-size:.8rem;font-weight:700;color:var(--muted);background:var(--card2);border:1px solid var(--line2);border-radius:10px;padding:9px 11px;display:flex;align-items:center;gap:8px}
+.cardio-inputs span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.cardio-inputs span:last-child{grid-column:1/-1}
+@media(max-width:420px){.cardio-inputs span:last-child{grid-column:auto}}
+.risk-scale{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.risk-btn{font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:12px 4px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--muted)}
+.risk-btn.low{color:#b7e28a}.risk-btn.med{color:var(--amber)}.risk-btn.high{color:var(--coral)}
+.risk-btn[aria-pressed="true"].low{background:#243312;border-color:#5d7d22;color:#d6f2ac}
+.risk-btn[aria-pressed="true"].med{background:#332a10;border-color:#8a7124;color:#ffe08a}
+.risk-btn[aria-pressed="true"].high{background:#3a1e12;border-color:#9c4c2c;color:#ffc4ab}
+.risk-detail{margin-top:14px;border:1px solid var(--line2);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:.92rem;line-height:1.55;min-height:4.6em}
+.risk-detail b{color:var(--text)}
+.risk-detail.alert{background:#2b1a12;border-color:#6b3a2a;color:#ffd9cc}
+.risk-detail.alert b{color:#fff}
+
+/* PlacementQuest visual */
+.pq-body{padding:22px}
+@media(max-width:420px){.pq-body{padding:18px 15px}}
+.pq-road{display:grid;gap:8px;margin-top:16px}
+.pq-step{display:flex;gap:11px;align-items:flex-start;background:var(--card2);border:1px solid var(--line2);border-radius:11px;padding:11px 13px;font-size:.86rem;color:var(--muted)}
+.pq-step b{color:var(--text)}
+.pq-step i{width:22px;height:22px;border-radius:50%;background:var(--accent-dim);border:1px solid #4c5c30;color:var(--accent);display:grid;place-items:center;font-style:normal;font-family:"Archivo",sans-serif;font-weight:900;font-size:.72rem;flex:none;margin-top:1px}
+.pq-step.done i{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.pq-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.pq-btn{flex:1;min-width:104px;background:transparent;border:1px solid var(--line2);color:var(--muted);font-weight:800;font-size:.82rem;padding:11px 8px;border-radius:10px}
+.pq-btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.pq-detail{margin-top:12px;border:1px solid var(--line2);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:.92rem;line-height:1.55;min-height:4.2em}
+.pq-detail b{color:var(--text)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+
+<nav aria-label="Main">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top"><span class="monogram" aria-hidden="true">SR</span><span>Sachin Rajagopal<small class="sub-full">B.Tech AI &amp; DS · Aspiring Entrepreneur</small><small class="sub-short">AI &amp; DS · Entrepreneur</small></span></a>
+    <div class="nav-links">
+      <a href="#about">About</a><a href="#projects">Projects</a>
+      <a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#goals">Goals</a>
+    </div>
+    <a class="nav-cta" href="#contact">Let's connect</a>
+  </div>
+</nav>
+
+<main id="main">
+<!-- HERO -->
+<header class="hero" id="top"><canvas id="particles" aria-hidden="true"></canvas><div class="orb orb-a" aria-hidden="true"></div><div class="orb orb-b" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="avail"><i aria-hidden="true"></i> Open to internships &amp; collaborations</span>
+      <div class="hero-loc">CHENNAI<br>TAMIL NADU, INDIA</div>
+    </div>
+    <h1><span class="solid">Sachin</span><span class="outline">Rajagopal<span class="dot">.</span></span></h1>
+    <div class="hero-grid">
+      <div>
+        <p class="exact-title">B.Tech AI &amp; Data Science Student at RIT Chennai <em>| Aspiring Entrepreneur</em></p>
+        <p class="aim"><span>My aim</span>“My aim is to run a company that helps everyone.”</p>
+        <div class="rotator"><span class="prompt" aria-hidden="true">&gt;</span> I am <span id="typed">an AI product builder</span></div>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="https://hins-studyai.ai.studio/" target="_blank" rel="noopener">Try StudyQuest AI ↗</a>
+          <a class="btn btn-ghost" href="https://cardiocaipredictor.ai.studio/" target="_blank" rel="noopener">Try Cardioc AI Arrest ↗</a>
+          <a class="btn btn-ghost" href="https://sachin-rajagopal.github.io/placementquest-ai/" target="_blank" rel="noopener">Try PlacementQuest AI ↗</a>
+          <a class="btn btn-ghost" href="#projects">View case studies ↓</a>
+        </div>
+      </div>
+      <aside class="hero-card tilt" aria-label="Profile summary">
+        <div class="who">
+          <div class="avatar" aria-hidden="true">SR</div>
+          <div>
+            <h2>Sachin Rajagopal</h2>
+            <div class="role">B.Tech AI &amp; Data Science Student at RIT Chennai | Aspiring Entrepreneur</div>
+          </div>
+        </div>
+        <div class="fact"><span>Studying</span><b>B.Tech AI &amp; Data Science, RIT Chennai (E Section)</b></div>
+        <div class="fact"><span>Building</span><b>StudyQuest AI · Cardioc AI Arrest · PlacementQuest AI</b></div>
+        <div class="fact"><span>Focus</span><b>AI products that help people</b></div>
+        <div class="fact"><span>Languages</span><b>Tamil · English</b></div>
+        <div class="fact"><span>Now learning</span><b>Generative AI · Communication · Entrepreneurship</b></div>
+      </aside>
+    </div>
+    <div class="stats rv" aria-label="Key facts">
+      <div class="stat"><div class="n"><span data-count="3">3</span></div><div class="l">Featured projects — StudyQuest AI, Cardioc AI Arrest &amp; PlacementQuest AI</div></div>
+      <div class="stat"><div class="n"><span data-count="2">2</span></div><div class="l">Languages — English + தமிழ் (Tamil)</div></div>
+      <div class="stat"><div class="n"><span data-count="25">25</span><small>-mark</small></div><div class="l">StudyQuest timed model paper — exactly 25 marks</div></div>
+      <div class="stat"><div class="n"><span data-count="10">10</span></div><div class="l">MCQ test in every StudyQuest exam pack</div></div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="kicker rv">01 · About me</div>
+    <h2 class="sec-title rv">Student by day.<br><em>Builder</em> every day.</h2>
+    <div class="about-grid">
+      <div class="rv">
+        <p>I'm <b>Sachin Rajagopal</b>, a B.Tech student in <b>Artificial Intelligence &amp; Data Science</b> at Rajalakshmi Institute of Technology, Chennai. I don't want to only study technology — I want to use it to solve real problems for real people.</p>
+        <p>That's why my flagship project is <b>StudyQuest AI</b>, an AI-powered personalized education platform that helps school and college students in India study smarter in <b>English and Tamil</b> — students enter their name, upload PDF study material, and get source-grounded exam questions, a priority order, a timed model paper and a daily study plan.</p>
+        <p>My second project, <b>Cardioc AI Arrest</b>, is a small Python prototype for cardiac arrest risk awareness. Small, honest, and built to help people act fast.</p>
+        <p>My third project, <b>PlacementQuest AI</b>, helps a student achieve their placement goal — it checks communication and skills, shows a clear skill roadmap for the job they want, teaches on every wrong aptitude answer, converts their resume, and rates their LinkedIn and GitHub profiles with a reason for every mark, in simple English and Tanglish.</p>
+        <p>Right now I'm improving my <b>communication first</b> — speaking clearly, listening well, and showing up every single day — while learning Generative AI and entrepreneurship. Small steps, done daily, build a company.</p>
+      </div>
+      <div class="pillars rv">
+        <div class="pillar"><div class="num" aria-hidden="true">01</div><div><h3>Help students learn better</h3><p>StudyQuest AI turns an uploaded PDF into source-grounded 2-mark, 5-mark and 13-mark questions, priority order, a 10-question MCQ test and an exactly 25-mark timed model paper.</p></div></div>
+        <div class="pillar"><div class="num" aria-hidden="true">02</div><div><h3>Help students reach placement</h3><p>PlacementQuest AI checks communication and skills, gives a clear per-job skill roadmap, daily aptitude practice that teaches on wrong answers, a resume converter, and LinkedIn/GitHub ratings with a reason for every mark.</p></div></div>
+        <div class="pillar"><div class="num" aria-hidden="true">03</div><div><h3>Build in public, improve daily</h3><p>Communication practice and product building — documented honestly, one day at a time. Proof over promises.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="kicker rv">02 · Featured projects</div>
+    <h2 class="sec-title rv">Case studies: things<br>I'm <em>building</em></h2>
+    <p class="sec-sub rv">Three featured projects, honestly labelled — the problem, the solution, what's built, and what's still in progress. No fake numbers, clients or certificates.</p>
+
+    <!-- StudyQuest AI -->
+    <article class="proj rv">
+      <div class="proj-grid">
+        <div class="proj-info">
+          <span class="proj-tag">Flagship · New version live</span>
+          <h3>StudyQuest AI — Exam &amp; Mastery OS</h3>
+          <div class="tagline">“Learn Smarter. Understand Deeper. Achieve More.”</div>
+          <div class="case">
+            <div class="case-block"><h4>The problem</h4><p>Students get pages of study material but no clear answer to <b>what to study first, which questions matter, and how to practise</b> in real exam format — especially in their own language.</p></div>
+            <div class="case-block"><h4>The solution</h4><p>An AI-powered personalized education platform for India in <b>English and Tamil</b>. Enter your name, upload PDF study material, and StudyQuest builds a <b>source-grounded exam pack</b> from your own material — questions grounded in the upload, not guessed from the network.</p></div>
+          </div>
+          <ul class="feat">
+            <li><span><b>Start with your name + PDF</b> — name entry welcome, then upload your own study material</span></li>
+            <li><span><b>Source-grounded exam pack</b> — 2-mark, 5-mark &amp; 13-mark questions with priority order</span></li>
+            <li><span><b>10-question MCQ test</b> — quick check of what you actually understood</span></li>
+            <li><span><b>Exam &amp; Mastery OS</b> — Today, Topics, Planner, Exams and Revision in one place</span></li>
+            <li><span><b>Exactly 25-mark timed model paper</b> — practise under real exam pressure</span></li>
+            <li><span><b>Diagnostic, flashcards &amp; Mistake Vault</b> — find weak areas and revise what you got wrong</span></li>
+            <li><span><b>Exam Style selector</b> — RIT CAT, Anna University semester, or Simple 25-mark; dark/light mode</span></li>
+          </ul>
+          <div class="chips"><span class="chip">PDF upload</span><span class="chip">English + தமிழ்</span><span class="chip">2 / 5 / 13-mark</span><span class="chip">25-mark model paper</span><span class="chip">Flashcards</span><span class="chip">Mistake Vault</span></div>
+          <div class="status"><i aria-hidden="true"></i><span><b>Honest status:</b> new Exam &amp; Mastery OS version is live and improving with real student material. Accuracy of generated questions is being refined — always cross-check with your source PDF.</span></div>
+          <div class="proj-actions">
+            <a class="btn btn-solid" href="https://hins-studyai.ai.studio/" target="_blank" rel="noopener">Open live app ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/sachin-rajagopal/studyquest-ai" target="_blank" rel="noopener">GitHub repo ↗</a>
+          </div>
+        </div>
+        <div class="proj-visual">
+          <div class="mock" aria-hidden="true">
+            <div class="mock-bar"><i></i><i></i><i></i><span>studyquest-ai · today</span></div>
+            <div class="mock-body">
+              <div class="mock-side"><div class="on">Today</div><div>Topics</div><div>Planner</div><div>Exams</div><div>Revision</div></div>
+              <div class="mock-main">
+                <h4>Today — Physics, Unit III</h4>
+                <div class="sub">Superconductivity · exam pack from your uploaded PDF · RIT CAT style</div>
+                <div class="tree">
+                  <b>Unit III</b> Superconductivity<br>
+                  &nbsp;&nbsp;├─ <span class="done">Meissner effect ✓</span><br>
+                  &nbsp;&nbsp;├─ Type I &amp; Type II<br>
+                  &nbsp;&nbsp;└─ Applications<br>
+                  <b>Unit IV</b> Optical Properties<br>
+                  <b>Unit V</b> Quantum Computing
+                </div>
+                <div class="qrow"><span>2-mark</span><span>5-mark</span><span class="hot">13-mark</span><span>MCQ ×10</span><span>Priority order</span></div>
+                <div class="mock-progress"><i></i></div>
+                <div class="mock-note">Diagnostic check · Flashcards · Mistake Vault</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="viz">
+            <h4>How StudyQuest works — tap a step</h4>
+            <div class="pipeline" role="group" aria-label="StudyQuest AI pipeline steps">
+              <button type="button" class="pipe" aria-pressed="true" data-detail="<b>Step 1 — Enter your name, upload PDF.</b> StudyQuest welcomes you by name and reads your own study material."><span class="dot2">1</span><b>Enter name, upload PDF</b><span>your study material</span></button>
+              <button type="button" class="pipe" aria-pressed="false" data-detail="<b>Step 2 — Exam pack.</b> Source-grounded 2-mark, 5-mark and 13-mark questions generated from your upload."><span class="dot2">2</span><b>Exam pack</b><span>2 / 5 / 13-mark</span></button>
+              <button type="button" class="pipe" aria-pressed="false" data-detail="<b>Step 3 — Priority + MCQ.</b> Questions ranked in priority order, plus a 10-question MCQ test."><span class="dot2">3</span><b>Priority + MCQ</b><span>10-question test</span></button>
+              <button type="button" class="pipe" aria-pressed="false" data-detail="<b>Step 4 — Model paper &amp; revise.</b> Exactly 25-mark timed model paper, then flashcards and Mistake Vault revision."><span class="dot2">4</span><b>Model paper &amp; revise</b><span>25-mark · flashcards</span></button>
+            </div>
+            <div class="pipe-detail" id="pipe-detail" aria-live="polite"><b>Step 1 — Enter your name, upload PDF.</b> StudyQuest welcomes you by name and reads your own study material.</div>
+          </div>
+
+          <div class="viz paper" aria-label="25-mark timed model paper visual">
+            <div class="paper-top">
+              <div class="paper-num">25<small>marks · timed</small></div>
+              <div class="paper-meta"><b>Model paper — exactly 25 marks</b>Every paper adds up to exactly 25. No more, no less — practise the real total, against the clock.</div>
+            </div>
+            <div class="ticks" id="ticks" aria-hidden="true"></div>
+            <div class="ticks-cap">25 TICKS = 25 MARKS</div>
+            <div class="style-row" role="group" aria-label="Exam style selector">
+              <button type="button" class="style-btn" aria-pressed="true" data-detail="<b>RIT CAT style</b> — paper follows the RIT CAT exam style.">RIT CAT</button>
+              <button type="button" class="style-btn" aria-pressed="false" data-detail="<b>Anna University semester style</b> — paper follows the Anna University semester exam style.">Anna University</button>
+              <button type="button" class="style-btn" aria-pressed="false" data-detail="<b>Simple 25-mark style</b> — a clean, simple 25-mark paper for quick practice.">Simple 25-mark</button>
+            </div>
+            <div class="style-detail" id="style-detail" aria-live="polite"><b>RIT CAT style</b> — paper follows the RIT CAT exam style.</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Cardioc AI Arrest -->
+    <article class="proj rv">
+      <div class="proj-grid">
+        <div class="proj-info">
+          <span class="proj-tag alt">Health awareness · Python prototype</span>
+          <h3>Cardioc AI Arrest</h3>
+          <div class="tagline">Cardiac arrest risk awareness prototype — rule-based, built in Python.</div>
+          <div class="case">
+            <div class="case-block"><h4>The problem</h4><p>Warning signs like chest pain, breathlessness and heavy sweating are easy to ignore. In a cardiac emergency, <b>acting fast matters</b> — but many people don't know when to call for help.</p></div>
+            <div class="case-block"><h4>The solution</h4><p>A small first-year student prototype in <b>Python</b> that asks five simple questions and gives a clear, <b>rule-based Low / Medium / High</b> risk level — with high risk advising you to <b>call 108 / 112 immediately</b>.</p></div>
+          </div>
+          <ul class="feat">
+            <li><span><b>Five simple inputs</b> — age, chest pain, breathlessness, sweating and pulse rate</span></li>
+            <li><span><b>Clear risk level</b> — rule-based Low / Medium / High result, no black box</span></li>
+            <li><span><b>Act fast on High</b> — advises calling 108 / 112 immediately</span></li>
+          </ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Rule-based</span><span class="chip">Health awareness</span><span class="chip">108 / 112</span></div>
+          <div class="status"><i aria-hidden="true"></i><span><b>Honest status:</b> awareness only — not a medical device or diagnosis. No accuracy claimed. It is a learning prototype, not a replacement for medical help.</span></div>
+          <div class="proj-actions">
+            <a class="btn btn-solid" href="https://cardiocaipredictor.ai.studio/" target="_blank" rel="noopener">Open live app ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/sachin-rajagopal/cardioc-ai-arrest" target="_blank" rel="noopener">GitHub repo ↗</a>
+          </div>
+        </div>
+        <div class="proj-visual">
+          <div class="mock" aria-label="Cardioc AI Arrest risk visual">
+            <div class="mock-bar"><i></i><i></i><i></i><span>cardioc-ai-arrest · awareness prototype</span></div>
+            <div class="cardio-body">
+              <div class="cardio-head">
+                <div class="cardio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8 3.8c0 5.7-8 10.7-8 10.7z"/><path d="M6.5 12h3l1.4-2.6 2 4.4 1.4-1.8h3.2"/></svg></div>
+                <div><h4>Cardiac arrest risk awareness</h4><p>Five questions · rule-based result</p></div>
+              </div>
+              <div class="ecg" aria-hidden="true"><svg viewBox="0 0 420 54" preserveAspectRatio="none"><polyline points="0,30 70,30 88,30 98,16 110,44 122,30 175,30 193,30 203,8 216,48 228,30 285,30 303,30 313,18 325,42 337,30 420,30"/></svg></div>
+              <div class="cardio-inputs" aria-hidden="true">
+                <span>Age</span><span>Chest pain</span><span>Breathlessness</span><span>Sweating</span><span>Pulse rate</span>
+              </div>
+              <div class="risk-scale" role="group" aria-label="What the prototype displays for each risk level">
+                <button type="button" class="risk-btn low" aria-pressed="false" data-alert="0" data-detail="<b>Low</b> — the prototype displays a Low risk level from the answers given. Awareness only: it cannot rule out a medical problem.">Low</button>
+                <button type="button" class="risk-btn med" aria-pressed="false" data-alert="0" data-detail="<b>Medium</b> — the prototype displays a Medium risk level and urges caution. Awareness only — not a diagnosis.">Medium</button>
+                <button type="button" class="risk-btn high" aria-pressed="true" data-alert="1" data-detail="<b>High risk? Call 108 / 112 immediately.</b><br>Awareness only — not a medical device or diagnosis.">High</button>
+              </div>
+              <div class="risk-detail alert" id="risk-detail" aria-live="polite"><b>High risk? Call 108 / 112 immediately.</b><br>Awareness only — not a medical device or diagnosis.</div>
+            </div>
+          </div>
+          <p class="mock-note" style="text-align:center;max-width:470px">Tap Low / Medium / High to see what the prototype displays. No accuracy claimed.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- PlacementQuest AI -->
+    <article class="proj rv">
+      <div class="proj-grid">
+        <div class="proj-info">
+          <span class="proj-tag alt">Placement readiness · Rule-based prototype</span>
+          <h3>PlacementQuest AI</h3>
+          <div class="tagline">Helps a student achieve their placement goal — know your weak points, know what to learn next.</div>
+          <div class="case">
+            <div class="case-block"><h4>The problem</h4><p>Many students want a good placement but don't know <b>where they are weak, what to learn for the job they want, or why their resume and profiles get low marks</b> — and most guidance is in hard English.</p></div>
+            <div class="case-block"><h4>The solution</h4><p>PlacementQuest checks a student's <b>communication and skills</b>, finds the weak points, and shows a <b>clear skill roadmap for their target job</b> — what to learn, in what order — explained in <b>simple English and Tanglish</b>, starting with what the website does.</p></div>
+          </div>
+          <ul class="feat">
+            <li><span><b>Communication &amp; skill check</b> — finds weak points first, then shows what to fix</span></li>
+            <li><span><b>Clear per-job skill roadmap</b> — exactly what to learn for the job you want</span></li>
+            <li><span><b>Daily aptitude test that teaches</b> — every wrong answer comes with the lesson, not just the answer</span></li>
+            <li><span><b>Resume builder &amp; converter</b> — 3 templates, company-wise versions, better old-resume reading</span></li>
+            <li><span><b>LinkedIn &amp; GitHub rating</b> — from profile URLs, with a reason for every mark and the fix to gain it</span></li>
+            <li><span><b>Free courses</b> — linked for each skill on the roadmap, so learning costs nothing to start</span></li>
+            <li><span><b>Simple English / Tanglish</b> — guidance a first-year student can actually follow</span></li>
+          </ul>
+          <div class="chips"><span class="chip">Skill roadmap</span><span class="chip">Daily aptitude</span><span class="chip">Resume converter</span><span class="chip">3 templates</span><span class="chip">Company-wise resume</span><span class="chip">LinkedIn / GitHub rating</span><span class="chip">Free courses</span><span class="chip">Tanglish</span></div>
+          <div class="status"><i aria-hidden="true"></i><span><b>Honest status:</b> a rule-based prototype, not live AI — and <b>no job guarantee</b>. It shows the path and the weak points; the student still has to walk it. Progress auto-saves in the tab, with a downloadable progress file to keep it.</span></div>
+          <div class="proj-actions">
+            <a class="btn btn-solid" href="https://sachin-rajagopal.github.io/placementquest-ai/" target="_blank" rel="noopener">Open live app ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/sachin-rajagopal/placementquest-ai" target="_blank" rel="noopener">GitHub repo ↗</a>
+          </div>
+        </div>
+        <div class="proj-visual">
+          <div class="mock" aria-label="PlacementQuest AI roadmap visual">
+            <div class="mock-bar"><i></i><i></i><i></i><span>placementquest-ai · your roadmap</span></div>
+            <div class="pq-body">
+              <div class="cardio-head">
+                <div class="cardio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+                <div><h4>Your placement roadmap</h4><p>Weak points first · simple English / Tanglish</p></div>
+              </div>
+              <div class="pq-road" aria-hidden="true">
+                <div class="pq-step done"><i>✓</i><span><b>Check</b> — communication &amp; skills tested, weak points found</span></div>
+                <div class="pq-step"><i>2</i><span><b>Learn</b> — per-job skill roadmap + free courses</span></div>
+                <div class="pq-step"><i>3</i><span><b>Practise</b> — daily aptitude, teaches on every wrong answer</span></div>
+                <div class="pq-step"><i>4</i><span><b>Show</b> — resume converter + LinkedIn/GitHub rating with reasons</span></div>
+              </div>
+              <div class="pq-tabs" role="group" aria-label="PlacementQuest AI tools">
+                <button type="button" class="pq-btn" aria-pressed="true" data-detail="<b>Resume converter</b> — paste your old resume, pick from 3 templates and a company-wise version, and download a cleaner resume.">Resume converter</button>
+                <button type="button" class="pq-btn" aria-pressed="false" data-detail="<b>Profile rating with reasons</b> — paste your LinkedIn or GitHub URL and see the reason for every mark: good points, missing points, and the exact fix to gain each mark.">Profile rating</button>
+                <button type="button" class="pq-btn" aria-pressed="false" data-detail="<b>Daily aptitude that teaches</b> — answer wrong and PlacementQuest explains the concept in simple English/Tanglish, so the mistake becomes the lesson.">Daily aptitude</button>
+              </div>
+              <div class="pq-detail" id="pq-detail" aria-live="polite"><b>Resume converter</b> — paste your old resume, pick from 3 templates and a company-wise version, and download a cleaner resume.</div>
+            </div>
+          </div>
+          <p class="mock-note" style="text-align:center;max-width:470px">Tap a tool to see what it does. Rule-based prototype — no job guarantee.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+/* SKILLS + LEARNING */
+#skills{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.focus-panel{margin-top:50px;background:var(--card);border:1px solid var(--line2);border-radius:22px;padding:32px;display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:center}
+@media(max-width:820px){.focus-panel{grid-template-columns:1fr;padding:26px 22px}}
+.focus-panel h3{font-size:1.5rem;font-weight:900}
+.focus-panel .note{color:var(--muted);font-size:.94rem;margin-top:10px}
+.focus-row{margin-bottom:18px}.focus-row:last-child{margin-bottom:0}
+.focus-row .fr-top{display:flex;justify-content:space-between;gap:14px;font-size:.92rem;margin-bottom:7px}
+.focus-row .fr-top b{font-weight:800}
+.focus-row .fr-top span{font-family:"JetBrains Mono",monospace;font-size:.7rem;color:var(--accent);font-weight:700;text-align:right;letter-spacing:.06em}
+.focus-track{height:11px;background:var(--card2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.focus-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#5d7d22,var(--accent));transition:width 1.3s cubic-bezier(.22,1,.36,1)}
+.focus-fill.soft{background:linear-gradient(90deg,#3d4c22,#8fb83a)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+@media(max-width:900px){.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.skill-grid{grid-template-columns:1fr}}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .25s,transform .25s}
+.skill:hover{border-color:#4c5c30;transform:translateY(-3px)}
+.skill .ic{width:46px;height:46px;border-radius:13px;background:var(--accent-dim);display:grid;place-items:center;margin-bottom:16px}
+.skill .ic svg{width:23px;height:23px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.skill h3{font-size:1.12rem;font-weight:800}
+.skill p{color:var(--muted);font-size:.94rem;margin:8px 0 16px}
+.level{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid #4c5c30;padding:5px 11px;border-radius:999px;display:inline-block}
+.level.learn{color:var(--muted);border-color:var(--line2)}
+.learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+@media(max-width:860px){.learn-grid{grid-template-columns:1fr}}
+.learn{border:1px dashed var(--line2);border-radius:18px;padding:28px;background:var(--card)}
+.learn .no{font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+.learn h3{font-size:1.3rem;font-weight:900;margin:12px 0 8px}
+.learn p{color:var(--muted);margin:0;font-size:.96rem}
+/* JOURNEY */
+.timeline{margin-top:56px;position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--accent),var(--line2))}
+.timeline::after{content:"";position:absolute;left:9px;top:6px;width:2px;height:0;background:var(--accent);box-shadow:0 0 14px rgba(200,240,74,.55)}
+.t-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:22px;transition:border-color .25s,transform .25s}
+.t-item:hover{border-color:#4c5c30;transform:translateX(5px)}
+.t-item:last-child{margin-bottom:0}
+.t-item::before{content:"";position:absolute;left:-35px;top:26px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);z-index:1}
+.t-item.next::before{border-style:dashed;border-color:var(--dim)}
+.t-item .when{font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.t-badge{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid #4c5c30;color:var(--accent);padding:4px 10px;border-radius:999px;margin-left:10px;vertical-align:2px}
+.t-badge.plan{border-color:var(--line2);color:var(--dim)}
+.t-item h3{font-size:1.4rem;font-weight:800;margin:8px 0 6px}
+.t-item p{color:var(--muted);margin:0;max-width:700px}
+/* GOALS + CONTACT */
+#goals{background:var(--bg2);border-top:1px solid var(--line)}
+.goal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+@media(max-width:860px){.goal-grid{grid-template-columns:1fr}}
+.goal{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--card);transition:border-color .25s,transform .25s}
+.goal:hover{border-color:#4c5c30;transform:translateY(-3px)}
+.goal .no{font-family:"Archivo",sans-serif;font-weight:900;font-size:2.6rem;color:transparent;-webkit-text-stroke:1.5px var(--accent);line-height:1}
+.goal h3{font-size:1.2rem;font-weight:800;margin:16px 0 8px}
+.goal p{color:var(--muted);margin:0;font-size:.96rem}
+.contact-wrap{padding:96px 0}
+@media(max-width:640px){.contact-wrap{padding:64px 0}section{padding:64px 0}}
+.contact{position:relative;overflow:hidden;background:linear-gradient(135deg,#d8f76a,var(--accent) 45%,#9ccb34);color:var(--accent-ink);border-radius:30px;padding:64px 48px;text-align:center}
+@media(max-width:640px){.contact{padding:44px 24px}}
+.contact::before{content:"HELLO";position:absolute;right:-10px;bottom:-34px;font-family:"Archivo",sans-serif;font-weight:900;font-size:9rem;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(22,32,10,.16);pointer-events:none}
+.contact>*{position:relative;z-index:1}
+.contact h2{font-size:clamp(2.1rem,6vw,3.8rem);font-weight:900;text-transform:uppercase}
+.contact p{max-width:580px;margin:18px auto 0;font-weight:600;color:#2c3d15}
+.contact .aim-line{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.05rem;color:var(--accent-ink)}
+.contact-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn-dark{background:var(--accent-ink);color:var(--accent);border-color:var(--accent-ink)}
+.btn-outline-dark{background:transparent;color:var(--accent-ink);border-color:rgba(22,32,10,.55)}
+footer{border-top:1px solid var(--line);padding:34px 0 44px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--dim);font-size:.9rem}
+.foot b{color:var(--text)}
+.foot a{color:var(--muted);text-decoration:none;font-weight:700}
+.foot a:hover{color:var(--accent)}
+@media(max-width:900px){.hero-grid,.about-grid,.focus-panel,.learn-grid,.goal-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){.skill-grid{grid-template-columns:minmax(0,1fr)}}
+.hero-grid>*,.about-grid>*,.focus-panel>*,.skill-grid>*,.learn-grid>*,.goal-grid>*{min-width:0}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track,.avail i,.orb,.ecg polyline{animation:none!important}
+  .ecg polyline{stroke-dashoffset:0}
+  .rv{opacity:1;transform:none;transition:none}
+  #typed{border-right:none}
+  .focus-fill,.mock-progress i,.ticks i{transition:none}
+  .btn:hover,.skill:hover,.goal:hover,.t-item:hover{transform:none}
+}
+</style>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="kicker rv">03 · Skills</div>
+    <h2 class="sec-title rv">What I can do —<br>and what I'm <em>learning</em></h2>
+    <div class="focus-panel rv">
+      <div><h3>Current learning focus</h3><p class="note">Where my effort is going right now — this shows focus, not expert level. I update it as I grow: communication practice every day, StudyQuest and PlacementQuest building every week.</p></div>
+      <div>
+        <div class="focus-row"><div class="fr-top"><b>AI product building</b><span>BUILDING NOW</span></div><div class="focus-track"><div class="focus-fill" data-w="88"></div></div></div>
+        <div class="focus-row"><div class="fr-top"><b>Prompt engineering</b><span>BUILDING NOW</span></div><div class="focus-track"><div class="focus-fill" data-w="82"></div></div></div>
+        <div class="focus-row"><div class="fr-top"><b>Communication</b><span>PRACTISING DAILY</span></div><div class="focus-track"><div class="focus-fill" data-w="76"></div></div></div>
+        <div class="focus-row"><div class="fr-top"><b>Generative AI</b><span>LEARNING</span></div><div class="focus-track"><div class="focus-fill soft" data-w="56"></div></div></div>
+        <div class="focus-row"><div class="fr-top"><b>Placement &amp; resume tools</b><span>BUILDING NOW</span></div><div class="focus-track"><div class="focus-fill" data-w="80"></div></div></div>
+        <div class="focus-row"><div class="fr-top"><b>Entrepreneurship</b><span>LEARNING BY DOING</span></div><div class="focus-track"><div class="focus-fill soft" data-w="58"></div></div></div>
+      </div>
+    </div>
+    <div class="skill-grid">
+      <div class="skill rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div><h3>AI Product Building</h3><p>Designing AI features that solve real student problems — source-grounded exam packs and timed model papers in StudyQuest, skill roadmaps and resume tools in PlacementQuest.</p><span class="level">Building now</span></div>
+      <div class="skill rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></div><h3>Prompt Engineering</h3><p>Detailed, structured prompts for apps and exam packs — from master product specs to source-grounded question generation.</p><span class="level">Building now</span></div>
+      <div class="skill rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><h3>App Development</h3><p>Learning to build to a professional standard — shipping StudyQuest AI's Exam &amp; Mastery OS, the Cardioc AI Arrest Python prototype, and PlacementQuest AI on GitHub Pages.</p><span class="level learn">Learning</span></div>
+      <div class="skill rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div><h3>Generative AI</h3><p>Studying how generative AI works and how to use it responsibly in real products for students.</p><span class="level learn">Currently learning</span></div>
+      <div class="skill rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h7M8.5 14h4"/></svg></div><h3>Communication</h3><p>Daily speaking practice — clear, slow, confident. My No. 1 entrepreneur skill, and the same check PlacementQuest runs for students.</p><span class="level learn">Practising daily</span></div>
+      <div class="skill rv"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3>Entrepreneurship</h3><p>Learning by building — product, users and money basics, one honest step at a time.</p><span class="level learn">In progress</span></div>
+    </div>
+
+    <div class="learn-grid" aria-label="Currently learning">
+      <div class="learn rv"><div class="no">Currently learning · 01</div><h3>Generative AI</h3><p>How modern AI models work, and how to build accurate, source-grounded features with them — the core of StudyQuest AI, and the next step for PlacementQuest beyond rules.</p></div>
+      <div class="learn rv"><div class="no">Currently learning · 02</div><h3>Communication</h3><p>Speaking with confidence in Tamil and English — daily camera practice, clear structure, honest delivery.</p></div>
+      <div class="learn rv"><div class="no">Currently learning · 03</div><h3>Entrepreneurship</h3><p>Turning a student project into a real company that helps everyone — users first, proof over promises.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="kicker rv">04 · Journey</div>
+    <h2 class="sec-title rv">The story <em>so far</em></h2>
+    <div class="timeline">
+      <div class="t-item rv"><div class="when">2026 · RIT Chennai<span class="t-badge">Started</span></div><h3>Started B.Tech in AI &amp; Data Science</h3><p>Joined Rajalakshmi Institute of Technology, Chennai — E section. Decided early: I won't just study technology, I'll build with it.</p></div>
+      <div class="t-item rv"><div class="when">Dec 2026<span class="t-badge">New version live</span></div><h3>StudyQuest AI — Exam &amp; Mastery OS</h3><p>Built the new version: name entry, PDF upload, source-grounded 2/5/13-mark questions, priority order, 10-question MCQ test, Today / Topics / Planner / Exams / Revision, exactly 25-mark timed model paper, diagnostic, flashcards, Mistake Vault and Exam Style selector — in English and Tamil.</p></div>
+      <div class="t-item rv"><div class="when">Dec 2026<span class="t-badge">Prototype</span></div><h3>Cardioc AI Arrest</h3><p>Built a Python cardiac arrest risk awareness prototype: five inputs, rule-based Low / Medium / High result, and 108 / 112 advice on high risk. Awareness only — no accuracy claimed.</p></div>
+      <div class="t-item rv"><div class="when">Dec 2026<span class="t-badge">Live on GitHub Pages</span></div><h3>PlacementQuest AI</h3><p>Built a placement-readiness prototype: communication and skill checks, a clear per-job skill roadmap, daily aptitude that teaches on wrong answers, a resume converter with 3 templates and company-wise versions, LinkedIn/GitHub ratings with a reason for every mark, and free courses — in simple English and Tanglish. Rule-based, no job guarantee.</p></div>
+      <div class="t-item rv"><div class="when">Dec 2026 – Jan 2027<span class="t-badge">In progress</span></div><h3>Entrepreneur skill plan</h3><p>Communication first — daily speaking practice, Generative AI learning, and product building, documented honestly.</p></div>
+      <div class="t-item next rv"><div class="when">Next<span class="t-badge plan">Planned</span></div><h3>Real students, real feedback</h3><p>Test StudyQuest AI and PlacementQuest AI with real students on their own material and placement goals, improve both from their feedback, and keep building in public on GitHub and LinkedIn.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GOALS -->
+<section id="goals">
+  <div class="wrap">
+    <div class="kicker rv">05 · Goals</div>
+    <h2 class="sec-title rv">Where this is <em>going</em></h2>
+    <div class="goal-grid">
+      <div class="goal rv"><div class="no" aria-hidden="true">01</div><h3>A company that helps everyone</h3><p>Students learning better with StudyQuest AI and reaching placement with PlacementQuest AI first — one company that helps everyone, built step by step from Tamil Nadu.</p></div>
+      <div class="goal rv"><div class="no" aria-hidden="true">02</div><h3>Communication that opens doors</h3><p>Speak clearly and confidently in Tamil and English — with classmates, teachers and, one day, a team.</p></div>
+      <div class="goal rv"><div class="no" aria-hidden="true">03</div><h3>Proof over promises</h3><p>Real students testing StudyQuest and PlacementQuest, real work on GitHub. Every claim backed by work you can see.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="wrap contact-wrap">
+  <div class="contact rv" id="contact">
+    <h2>Let's build<br>something helpful</h2>
+    <p class="aim-line">“My aim is to run a company that helps everyone.”</p>
+    <p>Student, educator, or fellow builder — if StudyQuest AI can help you learn better, or PlacementQuest AI can help you reach your placement goal, I'd love to talk. Clear communication, honest work, daily effort.</p>
+    <div class="contact-btns">
+      <a class="btn btn-dark" href="https://github.com/sachin-rajagopal" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-outline-dark" href="https://www.linkedin.com/in/sachin-rajagopal-6967aa458/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-outline-dark" href="https://hins-studyai.ai.studio/" target="_blank" rel="noopener">Try StudyQuest AI ↗</a>
+      <a class="btn btn-outline-dark" href="https://cardiocaipredictor.ai.studio/" target="_blank" rel="noopener">Try Cardioc AI Arrest ↗</a>
+      <a class="btn btn-outline-dark" href="https://sachin-rajagopal.github.io/placementquest-ai/" target="_blank" rel="noopener">Try PlacementQuest AI ↗</a>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>Sachin Rajagopal</b> · B.Tech AI &amp; Data Science Student at RIT Chennai | Aspiring Entrepreneur</div>
+    <div><a href="https://github.com/sachin-rajagopal" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/sachin-rajagopal-6967aa458/" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div>Chennai, Tamil Nadu · Tamil · English</div>
+  </div>
+</footer>
+
+<script>
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Marquee (duplicated for seamless loop)
+var items=["StudyQuest AI","Cardioc AI Arrest","PlacementQuest AI","English + தமிழ்","AI Product Builder","Prompt Engineering","Students First","Build in Public","RIT Chennai"];
+var track=document.getElementById('mq'),html='';
+for(var r=0;r<2;r++){items.forEach(function(t,i){html+='<span>'+(i%2?'<b>✦</b> ':'')+t+'</span>';});}
+track.innerHTML=html;
+
+// 25 ticks = 25 marks
+var ticks=document.getElementById('ticks');
+if(ticks){for(var k=0;k<25;k++){var tick=document.createElement('i');ticks.appendChild(tick);}}
+
+// Scroll reveal + stagger
+document.querySelectorAll('.skill-grid .rv,.goal-grid .rv,.learn-grid .rv').forEach(function(el,i){el.style.setProperty('--d',(i%3)*0.08+'s');});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+
+// Counters, focus bars, mock progress, ticks
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;io2.unobserve(e.target);
+  e.target.querySelectorAll('[data-count]').forEach(function(el){
+    var end=+el.dataset.count;if(reduced){el.textContent=end;return;}
+    var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  });
+  e.target.querySelectorAll('.focus-fill').forEach(function(f){f.style.width=f.dataset.w+'%';});
+  e.target.querySelectorAll('.mock-progress').forEach(function(m){m.classList.add('go');});
+  e.target.querySelectorAll('.ticks').forEach(function(t){
+    if(reduced){t.classList.add('go');return;}
+    var kids=t.children;
+    for(var i=0;i<kids.length;i++){(function(el,d){setTimeout(function(){el.style.background='var(--accent)';el.style.borderColor='var(--accent)';},d);})(kids[i],i*45);}
+  });
+});},{threshold:.2});
+document.querySelectorAll('.stats,.focus-panel,.proj').forEach(function(el){io2.observe(el);});
+
+// Toggle groups: pipeline steps, exam styles, risk levels
+function toggleGroup(btnSel,detailId){
+  var btns=document.querySelectorAll(btnSel),detail=document.getElementById(detailId);
+  if(!btns.length||!detail)return;
+  btns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      btns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      detail.innerHTML=btn.dataset.detail;
+      if(detailId==='risk-detail'){detail.classList.toggle('alert',btn.dataset.alert==='1');}
+    });
+  });
+}
+toggleGroup('.pipe','pipe-detail');
+toggleGroup('.style-btn','style-detail');
+toggleGroup('.risk-btn','risk-detail');
+toggleGroup('.pq-btn','pq-detail');
+
+// Scroll progress + timeline fill
+var prog=document.getElementById('progress'),tl=document.querySelector('.timeline'),tlStyle=null;
+function onScroll(){
+  var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+  prog.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+  if(tl){
+    var r=tl.getBoundingClientRect(),vh=window.innerHeight;
+    var done=Math.min(Math.max(vh*0.72-r.top,0),r.height);
+    if(!tlStyle){tlStyle=document.createElement('style');document.head.appendChild(tlStyle);}
+    tlStyle.textContent='.timeline::after{height:'+done+'px}';
+  }
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// Typing rotator
+(function(){
+  var el=document.getElementById('typed');if(!el)return;
+  var words=['an AI product builder','a prompt engineer','an aspiring entrepreneur','an AI & Data Science student','a builder in public'];
+  if(reduced){el.textContent=words[0];return;}
+  var wi=0,ci=words[0].length,del=false;
+  function tick(){
+    var w=words[wi];
+    if(del){ci--;if(ci===0){del=false;wi=(wi+1)%words.length;}}
+    else{ci++;if(ci===words[wi].length){del=true;el.textContent=words[wi];setTimeout(tick,1700);return;}}
+    el.textContent=words[wi].slice(0,ci);
+    setTimeout(tick,del?34:68);
+  }
+  setTimeout(function(){del=true;tick();},2000);
+})();
+
+// Hero particles (paused when hero off-screen)
+(function(){
+  if(reduced)return;
+  var cv=document.getElementById('particles');if(!cv)return;
+  var ctx=cv.getContext('2d'),pts=[],W=0,H=0,running=true;
+  function size(){
+    var r=cv.parentElement.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height;
+    var n=Math.min(60,Math.floor(W/20));pts=[];
+    for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.32,vy:(Math.random()-.5)*.32,r:Math.random()*1.7+.6});
+  }
+  size();window.addEventListener('resize',size);
+  new IntersectionObserver(function(es){running=es[0].isIntersecting;if(running)requestAnimationFrame(draw);}).observe(cv);
+  function draw(){
+    if(!running)return;
+    ctx.clearRect(0,0,W,H);
+    pts.forEach(function(p){
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fillStyle='rgba(200,240,74,.5)';ctx.fill();
+    });
+    for(var i=0;i<pts.length;i++)for(var j=i+1;j<pts.length;j++){
+      var a=pts[i],b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;
+      if(d<10000){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
+        ctx.strokeStyle='rgba(200,240,74,'+(0.12*(1-d/10000))+')';ctx.stroke();}
+    }
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+
+// Subtle tilt on hero card (fine pointers only)
+if(!reduced&&window.matchMedia('(pointer:fine)').matches){
+  document.querySelectorAll('.tilt').forEach(function(card){
+    card.addEventListener('mousemove',function(e){
+      var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      card.style.transform='perspective(1100px) rotateX('+(-y*3)+'deg) rotateY('+(x*4)+'deg)';
+    });
+    card.addEventListener('mouseleave',function(){card.style.transform='';});
+  });
+}
+</script>
+</body>
+</html>
