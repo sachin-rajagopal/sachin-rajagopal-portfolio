@@ -2,9 +2,12 @@
 
 B.Tech AI & Data Science Student at RIT Chennai | Aspiring Entrepreneur
 
+Live portfolio: https://sachin-rajagopal.github.io/sachin-rajagopal-portfolio/
+
 ## Projects
 
 - [StudyQuest AI](https://hins-studyai.ai.studio/)
+- [PlacementQuest AI](https://sachin-rajagopal.github.io/placementquest-ai/)
 - [Cardioc AI Arrest](https://cardiocaipredictor.ai.studio/)
 
 ## Connect
